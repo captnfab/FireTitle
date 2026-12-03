@@ -1,1 +1,47 @@
-{}
+{
+    "extensionDescription": {
+        "message": "Jeloouuuu Mandy"
+    },
+    "OG_currentWindow": {
+        "message": "Nuvarande fönster"
+    },
+    "OG_existingWindows": {
+        "message": "Existerande fönster"
+    },
+    "OG_defaultWindows": {
+        "message": "Standard fönster"
+    },
+    "OG_separator": {
+        "message": "Separator"
+    },
+    "O_windowName": {
+        "message": "Fönster namn"
+    },
+    "OG_currentProfile": {
+        "message": "Nuvarande profil"
+    },
+    "O_profileName": {
+        "message": "Profil namn"
+    },
+    "O_titlePattern": {
+        "message": "Titelmönster"
+    },
+    "O_preview": {
+        "message": "Förhandsgranska"
+    },
+    "B_useCurrentPatternAsDefault": {
+        "message": "Använd aktuellt mönster som standard"
+    },
+    "O_separator": {
+        "message": "Separator"
+    },
+    "B_applyCurPatternToExisting": {
+        "message": "Använd aktuellt mönster på öppna fönster"
+    },
+    "B_applyDefPatternToExisting": {
+        "message": "Tillämpa standardmönster på öppna fönster"
+    },
+    "B_moreinfo": {
+        "message": "Mer information"
+    }
+}
